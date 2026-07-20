@@ -1,4 +1,21 @@
 <laravel-boost-guidelines>
+=== .ai/application rules ===
+
+# Application Overview
+
+- This repository is the public website for *The Success Guide* by Edward Bjurstrom. Its main concerns are the book, Edward's background, the newsletter, and coaching or speaking services.
+- Treat the application as a static-first Laravel and Blade site. Avoid introducing database-backed or stateful behavior unless the user explicitly requests it.
+- Public pages are defined as parameter-free `GET` routes using the `web` middleware in `routes/web.php`. Shared site chrome and calls to action belong in the existing Blade components.
+
+# Static Export and Deployment
+
+- `App\Actions\ExportStaticSite` owns static export behavior. Keep `App\Console\Commands\ExportStaticSite` as a thin input and output adapter.
+- Run `npm run build` before `php artisan site:export` so the Vite manifest and compiled assets are available.
+- Never hardcode the production origin in Blade views or export logic. Pass the public base URL with `php artisan site:export --url=https://example.com`; when omitted, the command intentionally falls back to `APP_URL`.
+- The exporter writes route directories, HTML, and public assets to `dist` by default. `dist` is generated output and must remain untracked.
+- `.github/workflows/pages.yml` is the deployment path. It builds the frontend, passes GitHub Pages' computed base URL to `site:export`, uploads `dist`, and deploys the Pages artifact on pushes to `main`.
+- When adding a public page, keep it exportable without route parameters or update the export action and its tests to describe how finite parameter values are generated.
+
 === foundation rules ===
 
 # Laravel Boost Guidelines
@@ -19,10 +36,6 @@ This application is a Laravel application and its main Laravel ecosystems packag
 - pestphp/pest (PEST) - v4
 - phpunit/phpunit (PHPUNIT) - v12
 - tailwindcss (TAILWINDCSS) - v4
-
-## Skills Activation
-
-This project has domain-specific skills available in `**/skills/**`. You MUST activate the relevant skill whenever you work in that domain—don't wait until you're stuck.
 
 ## Conventions
 
@@ -112,6 +125,13 @@ This project has domain-specific skills available in `**/skills/**`. You MUST ac
 
 - The application is served by Laravel Herd at `https?://[kebab-case-project-dir].test`. Use the `get-absolute-url` tool to generate valid URLs. Never run commands to serve the site. It is always available.
 - Use the `herd` CLI to manage services, PHP versions, and sites (e.g. `herd sites`, `herd services:start <service>`, `herd php:list`). Run `herd list` to discover all available commands.
+
+=== tests rules ===
+
+# Test Enforcement
+
+- Every change must be programmatically tested. Write a new test or update an existing test, then run the affected tests to make sure they pass.
+- Run the minimum number of tests needed to ensure code quality and speed. Use `php artisan test --compact` with a specific filename or filter.
 
 === laravel/core rules ===
 

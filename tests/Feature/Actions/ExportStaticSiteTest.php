@@ -1,0 +1,85 @@
+<?php
+
+use App\Actions\ExportStaticSite;
+use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Route;
+
+beforeEach(function () {
+    $this->exportDirectory = storage_path('framework/testing/static-site');
+    $this->relativeExportDirectory = 'storage/framework/testing/static-site';
+
+    File::deleteDirectory($this->exportDirectory);
+});
+
+afterEach(function () {
+    File::deleteDirectory($this->exportDirectory);
+});
+
+it('exports every public static route and the public assets', function () {
+    config(['app.url' => 'https://successguide.test']);
+
+    Route::middleware('web')->get('/export-check', fn () => response('<!doctype html><h1>Export check</h1>'));
+
+    $exportedRoutes = app(ExportStaticSite::class)->handle(
+        $this->relativeExportDirectory,
+        'https://example.github.io/successguide/',
+    );
+
+    expect($exportedRoutes)
+        ->toHaveCount(5)
+        ->toContain('/', '/about', '/coaching', '/newsletter', '/export-check');
+
+    $expectedFiles = [
+        'index.html',
+        'about/index.html',
+        'coaching/index.html',
+        'newsletter/index.html',
+        'export-check/index.html',
+        'favicon.ico',
+        'images/edward-bjurstrom.jpg',
+        '.nojekyll',
+    ];
+
+    foreach ($expectedFiles as $path) {
+        expect(File::exists($this->exportDirectory.'/'.$path))->toBeTrue();
+    }
+
+    expect(File::exists($this->exportDirectory.'/index.php'))->toBeFalse()
+        ->and(File::get($this->exportDirectory.'/index.html'))
+        ->toContain('https://example.github.io/successguide/about')
+        ->toContain('https://example.github.io/successguide/build/assets/');
+});
+
+it('falls back to the configured application URL', function () {
+    config(['app.url' => 'https://configured.example/site']);
+
+    app(ExportStaticSite::class)->handle($this->relativeExportDirectory);
+
+    expect(File::get($this->exportDirectory.'/index.html'))
+        ->toContain('https://configured.example/site/about')
+        ->toContain('https://configured.example/site/build/assets/');
+});
+
+it('rejects output directories outside the project', function (string $outputDirectory) {
+    expect(fn () => app(ExportStaticSite::class)->handle($outputDirectory))
+        ->toThrow(InvalidArgumentException::class, 'project-relative child directory');
+})->with([
+    'parent directory' => '../static-site',
+    'absolute directory' => '/tmp/static-site',
+]);
+
+it('fails when a route cannot be rendered successfully', function () {
+    Route::middleware('web')->get('/broken-export', fn () => response('Broken', 500));
+
+    expect(fn () => app(ExportStaticSite::class)->handle($this->relativeExportDirectory))
+        ->toThrow(RuntimeException::class, 'Route /broken-export returned HTTP 500.');
+});
+
+it('rejects invalid site URLs', function (string $siteUrl) {
+    expect(fn () => app(ExportStaticSite::class)->handle($this->relativeExportDirectory, $siteUrl))
+        ->toThrow(InvalidArgumentException::class, 'absolute HTTP or HTTPS URL');
+})->with([
+    'relative URL' => '/successguide',
+    'unsupported scheme' => 'ftp://example.com',
+    'missing host' => 'not-a-url',
+]);
