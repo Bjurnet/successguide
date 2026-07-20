@@ -90,6 +90,7 @@ class ExportStaticSite
             ->filter(fn (Route $route): bool => in_array(Request::METHOD_GET, $route->methods(), true))
             ->filter(fn (Route $route): bool => in_array('web', $route->gatherMiddleware(), true))
             ->filter(fn (Route $route): bool => $route->parameterNames() === [])
+            ->filter(fn (Route $route): bool => ($route->defaults['static_export'] ?? true) === true)
             ->sortBy(fn (Route $route): string => $route->uri())
             ->values();
     }

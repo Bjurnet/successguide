@@ -1,6 +1,9 @@
 <x-site-layout
     title="The Success Guide — Edward Bjurstrom"
     description="The practical guide to thriving at work, leading under pressure, and building trust by Edward Bjurstrom."
+    :canonical="route('home')"
+    open-graph-type="book"
+    :book-author="route('about')"
 >
     <aside class="bg-navy px-5 py-2.5 text-center text-[13px] font-medium text-copy-light sm:text-[13.5px]">
         <span class="font-bold text-sky-light">Now available</span> — The Success Guide is out in paperback and Kindle.

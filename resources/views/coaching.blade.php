@@ -1,6 +1,7 @@
 <x-site-layout
     title="Coaching & Speaking — The Success Guide"
     description="Executive coaching, organizational consulting, and leadership speaking from Edward Bjurstrom and Mountain Top Consulting."
+    :canonical="route('coaching')"
 >
     <section class="bg-gradient-to-b from-mist-light to-white px-5 py-[60px] text-center sm:px-8 sm:py-[76px]">
         <div class="mx-auto max-w-[820px]">

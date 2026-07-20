@@ -1,6 +1,10 @@
 <x-site-layout
     title="About Edward Bjurstrom — The Success Guide"
     description="Meet Edward Bjurstrom, author of The Success Guide and a biopharmaceutical leader with more than forty years of experience."
+    :canonical="route('about')"
+    open-graph-type="profile"
+    profile-first-name="Edward"
+    profile-last-name="Bjurstrom"
 >
     <section class="bg-gradient-to-b from-mist-light to-white">
         <div class="mx-auto grid max-w-[1180px] items-center gap-12 px-5 py-14 sm:px-8 md:grid-cols-[auto_1fr] md:gap-16 md:py-[72px]">

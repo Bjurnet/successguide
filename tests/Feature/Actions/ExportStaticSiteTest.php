@@ -36,7 +36,14 @@ it('exports every public static route and the public assets', function () {
         'newsletter/index.html',
         'export-check/index.html',
         'favicon.ico',
+        'icon.svg',
+        'apple-touch-icon.png',
+        'manifest.webmanifest',
+        'icon-192.png',
+        'icon-mask.png',
+        'icon-512.png',
         'images/edward-bjurstrom.jpg',
+        'images/the-success-guide-og.png',
         '.nojekyll',
     ];
 
@@ -47,7 +54,16 @@ it('exports every public static route and the public assets', function () {
     expect(File::exists($this->exportDirectory.'/index.php'))->toBeFalse()
         ->and(File::get($this->exportDirectory.'/index.html'))
         ->toContain('https://example.github.io/successguide/about')
+        ->toContain('<link rel="canonical" href="https://example.github.io/successguide">')
+        ->toContain('<meta property="og:url" content="https://example.github.io/successguide">')
+        ->toContain('<meta property="book:author" content="https://example.github.io/successguide/about">')
+        ->toContain('<meta property="og:image" content="https://example.github.io/successguide/images/the-success-guide-og.png">')
+        ->toContain('<link rel="icon" href="https://example.github.io/successguide/favicon.ico" sizes="32x32">')
+        ->toContain('<link rel="icon" href="https://example.github.io/successguide/icon.svg" type="image/svg+xml">')
+        ->toContain('<link rel="manifest" href="https://example.github.io/successguide/manifest.webmanifest">')
         ->toContain('https://example.github.io/successguide/build/assets/');
+
+    expect(File::exists($this->exportDirectory.'/og-image/index.html'))->toBeFalse();
 });
 
 it('falls back to the configured application URL', function () {

@@ -1,6 +1,7 @@
 <x-site-layout
     title="Newsletter — The Success Guide"
     description="One practical leadership idea about trust, pressure, and leading well, delivered every other week by Edward Bjurstrom."
+    :canonical="route('newsletter')"
 >
     <section class="bg-gradient-to-b from-mist-light to-white px-5 py-16 text-center sm:px-8 sm:py-[76px]">
         <div class="mx-auto max-w-[760px]">
