@@ -5,7 +5,14 @@
     <section class="bg-gradient-to-b from-mist-light to-white">
         <div class="mx-auto grid max-w-[1180px] items-center gap-12 px-5 py-14 sm:px-8 md:grid-cols-[auto_1fr] md:gap-16 md:py-[72px]">
             <div class="mx-auto md:mx-0">
-                <img src="{{ asset('images/edward-bjurstrom.jpg') }}" alt="Edward Bjurstrom" class="w-[250px] shadow-[15px_14px_0_#1f8fd0,0_24px_48px_rgba(14,30,43,.2)] sm:w-[300px] sm:shadow-[18px_16px_0_#1f8fd0,0_24px_48px_rgba(14,30,43,.2)]">
+                <picture>
+                    <source
+                        type="image/webp"
+                        srcset="{{ asset('images/edward-bjurstrom-160.webp') }} 160w, {{ asset('images/edward-bjurstrom-240.webp') }} 240w, {{ asset('images/edward-bjurstrom-320.webp') }} 320w"
+                        sizes="(min-width: 640px) 300px, 250px"
+                    >
+                    <img src="{{ asset('images/edward-bjurstrom.jpg') }}" alt="Edward Bjurstrom" width="320" height="448" decoding="async" class="w-[250px] shadow-[15px_14px_0_#1f8fd0,0_24px_48px_rgba(14,30,43,.2)] sm:w-[300px] sm:shadow-[18px_16px_0_#1f8fd0,0_24px_48px_rgba(14,30,43,.2)]">
+                </picture>
             </div>
             <div>
                 <p class="mb-[18px] text-[12.5px] font-bold tracking-[0.14em] text-sky">ABOUT THE AUTHOR</p>

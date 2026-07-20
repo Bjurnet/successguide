@@ -23,7 +23,14 @@
                 </div>
             </div>
             <div class="flex justify-center py-3 md:py-0">
-                <img src="{{ asset('images/the-success-guide-cover.png') }}" alt="The Success Guide: How to Thrive in the Corporate Environment book cover" class="w-[250px] -rotate-3 shadow-[18px_15px_0_#0e1e2b,0_26px_50px_rgba(14,30,43,.25)] sm:w-[320px] sm:-rotate-4">
+                <picture>
+                    <source
+                        type="image/webp"
+                        srcset="{{ asset('images/the-success-guide-cover-260.webp') }} 260w, {{ asset('images/the-success-guide-cover-320.webp') }} 320w, {{ asset('images/the-success-guide-cover-500.webp') }} 500w, {{ asset('images/the-success-guide-cover-640.webp') }} 640w, {{ asset('images/the-success-guide-cover-1000.webp') }} 1000w"
+                        sizes="(min-width: 640px) 320px, 250px"
+                    >
+                    <img src="{{ asset('images/the-success-guide-cover.png') }}" alt="The Success Guide: How to Thrive in the Corporate Environment book cover" width="1000" height="1499" loading="eager" fetchpriority="high" decoding="async" class="w-[250px] -rotate-3 shadow-[18px_15px_0_#0e1e2b,0_26px_50px_rgba(14,30,43,.25)] sm:w-[320px] sm:-rotate-4">
+                </picture>
             </div>
         </div>
     </section>
@@ -115,7 +122,14 @@
 
     <section class="bg-navy text-white">
         <div class="mx-auto grid max-w-[1180px] items-center gap-10 px-5 py-[60px] sm:px-8 md:grid-cols-[auto_1fr] md:gap-12">
-            <img src="{{ asset('images/edward-bjurstrom.jpg') }}" alt="Edward Bjurstrom" class="h-[216px] w-[180px] object-cover shadow-[14px_14px_0_#1f8fd0]">
+            <picture>
+                <source
+                    type="image/webp"
+                    srcset="{{ asset('images/edward-bjurstrom-160.webp') }} 160w, {{ asset('images/edward-bjurstrom-240.webp') }} 240w, {{ asset('images/edward-bjurstrom-320.webp') }} 320w"
+                    sizes="180px"
+                >
+                <img src="{{ asset('images/edward-bjurstrom.jpg') }}" alt="Edward Bjurstrom" width="180" height="216" loading="lazy" decoding="async" class="h-[216px] w-[180px] object-cover shadow-[14px_14px_0_#1f8fd0]">
+            </picture>
             <div>
                 <h2 class="text-[26px] font-extrabold">Hi, I'm Ed Bjurstrom.</h2>
                 <p class="mt-3 max-w-[640px] text-base leading-[1.6] text-copy-light">I helped grow Amgen from startup to global leader, ran manufacturing for Gilead in Southern California, and co-founded a nonprofit serving medical clinics across Africa. This book is the guide I wish someone had handed me forty years ago.</p>

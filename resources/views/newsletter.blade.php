@@ -43,7 +43,14 @@
 
     <section class="px-5 py-[68px] sm:px-8">
         <div class="mx-auto grid max-w-[900px] items-center gap-10 sm:grid-cols-[auto_1fr] sm:gap-11">
-            <img src="{{ asset('images/edward-bjurstrom.jpg') }}" alt="Edward Bjurstrom" class="h-[180px] w-[150px] object-cover shadow-[12px_12px_0_#d9ecf6]">
+            <picture>
+                <source
+                    type="image/webp"
+                    srcset="{{ asset('images/edward-bjurstrom-160.webp') }} 160w, {{ asset('images/edward-bjurstrom-240.webp') }} 240w, {{ asset('images/edward-bjurstrom-320.webp') }} 320w"
+                    sizes="150px"
+                >
+                <img src="{{ asset('images/edward-bjurstrom.jpg') }}" alt="Edward Bjurstrom" width="150" height="180" loading="lazy" decoding="async" class="h-[180px] w-[150px] object-cover shadow-[12px_12px_0_#d9ecf6]">
+            </picture>
             <div>
                 <h2 class="text-2xl font-extrabold">Written by someone who's actually done it.</h2>
                 <p class="mt-2.5 text-[15.5px] leading-[1.65] text-copy">I'm Ed Bjurstrom — 18 years at Amgen, 12 at Gilead, teams of up to 1,500 people, and author of <em>The Success Guide</em>. Every issue comes from real decisions with real consequences, not theory.</p>
@@ -54,7 +61,14 @@
 
     <section class="bg-navy text-white">
         <div class="mx-auto grid max-w-[1180px] items-center gap-8 px-5 py-[52px] sm:px-8 md:grid-cols-[auto_1fr_auto] md:gap-11">
-            <img src="{{ asset('images/the-success-guide-cover.png') }}" alt="The Success Guide book cover" class="w-[130px] shadow-[12px_10px_0_#1f8fd0]">
+            <picture>
+                <source
+                    type="image/webp"
+                    srcset="{{ asset('images/the-success-guide-cover-130.webp') }} 130w, {{ asset('images/the-success-guide-cover-260.webp') }} 260w, {{ asset('images/the-success-guide-cover-320.webp') }} 320w"
+                    sizes="130px"
+                >
+                <img src="{{ asset('images/the-success-guide-cover.png') }}" alt="The Success Guide book cover" width="1000" height="1499" loading="lazy" decoding="async" class="w-[130px] shadow-[12px_10px_0_#1f8fd0]">
+            </picture>
             <div>
                 <h2 class="text-2xl font-extrabold">The newsletter is the conversation. The book is the map.</h2>
                 <p class="mt-2.5 max-w-[560px] text-[15px] leading-[1.6] text-copy-light">The Success Guide lays out the full framework — from how humans think to a complete case study — with key takeaways after every chapter.</p>
