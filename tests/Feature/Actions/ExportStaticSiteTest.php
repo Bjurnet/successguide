@@ -64,6 +64,10 @@ it('exports every public static route and the public assets', function () {
         ->toContain('https://example.github.io/successguide/build/assets/');
 
     expect(File::exists($this->exportDirectory.'/og-image/index.html'))->toBeFalse();
+
+    foreach (range(1, 4) as $module) {
+        expect(File::exists($this->exportDirectory.'/amazon-a-plus/module-'.$module.'/index.html'))->toBeFalse();
+    }
 });
 
 it('falls back to the configured application URL', function () {

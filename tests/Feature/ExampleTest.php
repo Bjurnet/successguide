@@ -6,7 +6,7 @@ it('renders the public site pages', function (string $route, string $heading) {
         ->assertSeeText($heading)
         ->assertSeeText('THE SUCCESS GUIDE');
 })->with([
-    'home' => ['home', "Careers don't stall for lack of talent."],
+    'home' => ['home', 'Master the human side of success.'],
     'about' => ['about', "I've spent forty years learning how people really work."],
     'coaching' => ['coaching', 'The book gives you the map.'],
     'newsletter' => ['newsletter', 'The Success Guide Newsletter'],
@@ -94,6 +94,25 @@ it('renders the Open Graph image regeneration canvas', function () {
         ->assertSeeText('Master the human side of success.')
         ->assertSee('images/the-success-guide-cover.png', escape: false);
 });
+
+it('renders a double-resolution Amazon A+ module canvas', function (
+    string $route,
+    string $copy,
+    int $outputHeight,
+) {
+    $this->get(route($route))
+        ->assertSuccessful()
+        ->assertSee('<meta name="robots" content="noindex, nofollow">', escape: false)
+        ->assertSee('width: 1940px', escape: false)
+        ->assertSee('height: '.$outputHeight.'px', escape: false)
+        ->assertSee('zoom: 2', escape: false)
+        ->assertSeeText($copy);
+})->with([
+    'hook' => ['amazon-a-plus.module-1', 'Master the human side of success.', 1200],
+    'framework' => ['amazon-a-plus.module-2', "You'll learn how to:", 600],
+    'organization' => ['amazon-a-plus.module-3', 'Five parts.', 600],
+    'author' => ['amazon-a-plus.module-4', 'Edward Bjurstrom', 600],
+]);
 
 it('stores the generated Open Graph image at the advertised dimensions', function () {
     $imagePath = public_path('images/the-success-guide-og.png');

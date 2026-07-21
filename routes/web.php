@@ -13,3 +13,21 @@ Route::view('/newsletter', 'newsletter')->name('newsletter');
 Route::view('/og-image', 'og-image')
     ->name('og-image')
     ->defaults('static_export', false);
+
+Route::prefix('amazon-a-plus')->name('amazon-a-plus.')->group(function () {
+    Route::view('/module-1', 'amazon-a-plus.module-1')
+        ->name('module-1')
+        ->defaults('static_export', false);
+
+    Route::view('/module-2', 'amazon-a-plus.module-2')
+        ->name('module-2')
+        ->defaults('static_export', false);
+
+    Route::view('/module-3', 'amazon-a-plus.module-3')
+        ->name('module-3')
+        ->defaults('static_export', false);
+
+    Route::view('/module-4', 'amazon-a-plus.module-4')
+        ->name('module-4')
+        ->defaults('static_export', false);
+});

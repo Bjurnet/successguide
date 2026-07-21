@@ -11,12 +11,12 @@
     </aside>
 
     <section class="bg-gradient-to-b from-mist-light to-white">
-        <div class="mx-auto grid max-w-[1180px] items-center gap-12 px-5 py-14 sm:px-8 md:grid-cols-[1.15fr_.85fr] md:gap-16 md:py-18">
+        <div class="mx-auto grid max-w-[1180px] items-center gap-12 px-5 py-14 sm:px-8 md:grid-cols-[1.15fr_.85fr] md:gap-[60px] md:pt-[72px] md:pb-16">
             <div>
-                <p class="mb-[18px] text-xs font-bold tracking-[0.14em] text-sky sm:text-[12.5px]">NEW FROM EDWARD BJURSTROM · 40 YEARS OF PHARMA LEADERSHIP</p>
-                <h1 class="text-[36px] leading-[1.12] font-extrabold tracking-[-0.015em] text-balance sm:text-[46px]">Careers don't stall for lack of talent. They stall because of how people think under pressure.</h1>
-                <p class="mt-[22px] max-w-[540px] font-serif text-[18px] leading-[1.6] text-copy-dark sm:text-[19px] sm:leading-[1.55]">I spent four decades leading teams of up to 1,500 people at Amgen and Gilead. <em>The Success Guide</em> is everything I learned about how people actually think, lead, and build trust — distilled into one practical roadmap.</p>
-                <div class="mt-[30px] flex flex-col items-start gap-3.5 sm:flex-row sm:items-center">
+                <p class="mb-5 text-[13px] font-extrabold tracking-[0.18em] text-sky">NEW FROM EDWARD BJURSTROM</p>
+                <h1 class="text-[38px] leading-[1.06] font-extrabold tracking-[-0.015em] uppercase text-balance sm:text-[46px] lg:text-[54px]">Master the <span class="text-sky">human side</span> of success.</h1>
+                <p class="mt-6 max-w-[480px] font-serif text-[18px] leading-[1.55] text-copy-dark sm:text-xl sm:leading-[1.5]">A practical guide to thinking, leading, and building trust under pressure, from forty years on the front lines of biopharma.</p>
+                <div class="mt-8 flex flex-col items-start gap-3.5 sm:flex-row sm:items-center">
                     <a href="https://www.amazon.com/dp/B0G4RBL543" target="_blank" rel="noopener" class="bg-sky px-[30px] py-[15px] text-center text-base font-bold text-white shadow-[0_4px_14px_rgba(31,143,208,.35)] transition-colors hover:bg-sky-dark">Get the Book on Amazon →</a>
                     <a href="{{ route('newsletter') }}" class="border-[1.5px] border-[#9cc6de] px-6 py-[14px] text-[15px] font-semibold text-sky-dark transition-colors hover:bg-mist-light">Join the Newsletter</a>
                 </div>
