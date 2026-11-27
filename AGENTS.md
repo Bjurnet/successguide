@@ -16,6 +16,11 @@
 - `.github/workflows/pages.yml` is the deployment path. It builds the frontend, passes GitHub Pages' computed base URL to `site:export`, uploads `dist`, and deploys the Pages artifact on pushes to `main`.
 - When adding a public page, keep it exportable without route parameters or update the export action and its tests to describe how finite parameter values are generated.
 
+# Workflow
+
+- Work directly on the `main` branch: commit and push there rather than to a feature branch. Pushing to `main` deploys the site.
+- For small copy or text changes, skip writing and running tests. Tests are still expected for code, behavior, and structural changes.
+
 === foundation rules ===
 
 # Laravel Boost Guidelines
