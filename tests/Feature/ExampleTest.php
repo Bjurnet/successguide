@@ -176,3 +176,15 @@ it('serves responsive image candidates with intrinsic dimensions', function (str
     'about' => ['about', 'edward-bjurstrom-160.webp'],
     'newsletter' => ['newsletter', 'the-success-guide-cover-130.webp'],
 ]);
+
+it('lists the author credentials on the home page', function () {
+    $this->get(route('home'))
+        ->assertSuccessful()
+        ->assertSeeTextInOrder([
+            '18 YEARS AT AMGEN',
+            '12 YEARS AT GILEAD',
+            'LEADING 1,500+ PERSONNEL',
+            'FOUNDER, MOUNTAIN TOP CONSULTING',
+        ])
+        ->assertDontSeeText('TEAMS OF 1,500+');
+});

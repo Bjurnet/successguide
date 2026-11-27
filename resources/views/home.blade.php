@@ -42,7 +42,7 @@
         <div class="mx-auto flex max-w-[1180px] flex-wrap justify-center gap-x-16 gap-y-3 px-5 py-[22px] text-center text-xs font-bold tracking-[0.1em] text-copy-light sm:px-8 sm:text-[13px]">
             <span>18 YEARS AT AMGEN</span>
             <span>12 YEARS AT GILEAD</span>
-            <span>TEAMS OF 1,500+</span>
+            <span>LEADING 1,500+ PERSONNEL</span>
             <span>FOUNDER, MOUNTAIN TOP CONSULTING</span>
         </div>
     </section>
