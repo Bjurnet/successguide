@@ -37,7 +37,7 @@
             <div style="position:absolute;left:12px;right:0;bottom:0;height:70px;background:#0e1e2b;display:flex;align-items:center;justify-content:center;gap:56px;font-size:14px;font-weight:700;letter-spacing:.1em;color:#c3d2de">
                 <span>18 YEARS AT AMGEN</span>
                 <span>12 YEARS AT GILEAD</span>
-                <span>TEAMS OF 1,500+</span>
+                <span>LEADING 1,500+ PERSONNEL</span>
                 <span style="color:#e8a13a;letter-spacing:3px" aria-label="Five stars">★★★★★</span>
             </div>
 

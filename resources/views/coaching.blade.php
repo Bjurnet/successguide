@@ -64,7 +64,7 @@
         <div class="mx-auto flex max-w-[1180px] flex-wrap justify-center gap-x-14 gap-y-3 px-5 py-[22px] text-center text-xs font-semibold tracking-[0.08em] text-muted sm:px-8 sm:text-[13px]">
             <span>40+ YEARS IN BIOPHARMA</span>
             <span>AMGEN · GILEAD</span>
-            <span>TEAMS OF 1,500+</span>
+            <span>LEADING 1,500+ PERSONNEL</span>
             <span>AUTHOR, THE SUCCESS GUIDE</span>
             <span>CO-FOUNDER, COMPASSIONOW</span>
         </div>

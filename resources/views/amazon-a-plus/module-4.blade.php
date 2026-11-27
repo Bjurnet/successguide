@@ -10,7 +10,7 @@
                 <div style="font-size:12px;font-weight:700;letter-spacing:.15em;color:#1f8fd0;margin-bottom:12px">WRITTEN BY SOMEONE WHO'S ACTUALLY DONE IT</div>
                 <div style="font-size:24px;font-weight:800;margin-bottom:12px">Edward Bjurstrom</div>
                 <div style="font-size:15px;line-height:1.55;color:#33495c;max-width:560px;text-wrap:pretty;margin-bottom:16px">Eighteen years at Amgen, twelve at Gilead Sciences, leading teams of up to 1,500 people making life-saving medicines. Founder of Mountain Top Consulting and co-founder of CompassioNow, a nonprofit supporting medical clinics across rural Africa. <em>The Success Guide</em> is the book he wishes someone had handed him forty years ago.</div>
-                <div style="display:flex;gap:28px;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:#5f7484"><span>40+ YEARS IN BIOPHARMA</span><span>TEAMS OF 1,500+</span><span>AMGEN · GILEAD</span></div>
+                <div style="display:flex;gap:28px;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:#5f7484"><span>40+ YEARS IN BIOPHARMA</span><span>LEADING 1,500+ PERSONNEL</span><span>AMGEN · GILEAD</span></div>
             </div>
         </div>
     </section>
