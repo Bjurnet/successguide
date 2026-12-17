@@ -188,3 +188,11 @@ it('lists the author credentials on the home page', function () {
         ])
         ->assertDontSeeText('TEAMS OF 1,500+');
 });
+
+it('sends newsletter signups to the FormSubmit endpoint', function (string $route) {
+    $this->get(route($route))
+        ->assertSuccessful()
+        ->assertSee('action="'.config('services.formsubmit.newsletter_endpoint').'" method="post"', escape: false)
+        ->assertSee('name="email" type="email"', escape: false)
+        ->assertDontSee('kit.com', escape: false);
+})->with(['home', 'newsletter', 'blog.index']);

@@ -28,6 +28,10 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    'formsubmit' => [
+        'newsletter_endpoint' => env('NEWSLETTER_FORM_ENDPOINT', 'https://formsubmit.co/Ed.mountaintopconsult@gmail.com'),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

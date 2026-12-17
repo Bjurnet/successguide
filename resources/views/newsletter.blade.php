@@ -8,12 +8,14 @@
             <p class="mb-[18px] text-[12.5px] font-bold tracking-[0.14em] text-sky">FREE · EVERY OTHER WEEK</p>
             <h1 class="text-[36px] leading-[1.12] font-extrabold tracking-[-0.015em] sm:text-[44px]">The Success Guide Newsletter</h1>
             <p class="mt-5 font-serif text-[18px] leading-[1.6] text-copy-dark sm:text-[19px]">One practical idea about trust, pressure, and leading well — written the way I'd tell it to you over coffee. It took me forty years to learn these lessons. You'll get one every two weeks.</p>
-            <form action="https://thesuccessguide.kit.com" method="get" target="_blank" class="mx-auto mt-8 flex max-w-[500px] flex-col gap-2.5 sm:flex-row">
+            <form action="{{ config('services.formsubmit.newsletter_endpoint') }}" method="post" class="mx-auto mt-8 flex max-w-[500px] flex-col gap-2.5 sm:flex-row">
+                <input type="hidden" name="_subject" value="New newsletter signup — The Success Guide">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
                 <label for="newsletter-email" class="sr-only">Email address</label>
-                <input id="newsletter-email" name="email_address" type="email" autocomplete="email" required placeholder="you@company.com" class="min-w-0 flex-1 border-[1.5px] border-[#a9cde4] bg-white px-[18px] py-3.5 text-[15px] text-navy placeholder:text-[#7b90a1]">
+                <input id="newsletter-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" class="min-w-0 flex-1 border-[1.5px] border-[#a9cde4] bg-white px-[18px] py-3.5 text-[15px] text-navy placeholder:text-[#7b90a1]">
                 <button type="submit" class="bg-sky px-7 py-3.5 text-[15.5px] font-bold text-white shadow-[0_4px_14px_rgba(31,143,208,.35)] transition-colors hover:bg-sky-dark">Subscribe free</button>
             </form>
-            <p class="mt-[18px] text-[13.5px] text-muted">No spam, no selling your address. Unsubscribe anytime. <a href="https://thesuccessguide.kit.com" target="_blank" rel="noopener" class="text-sky-dark underline decoration-sky-dark/30 underline-offset-2 hover:decoration-sky-dark">Browse past issues ↗</a></p>
+            <p class="mt-[18px] text-[13.5px] text-muted">No spam, no selling your address. Unsubscribe anytime.</p>
         </div>
     </section>
 
