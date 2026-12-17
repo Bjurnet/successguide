@@ -29,7 +29,7 @@ return [
     ],
 
     'formsubmit' => [
-        'newsletter_endpoint' => env('NEWSLETTER_FORM_ENDPOINT', 'https://formsubmit.co/Ed.mountaintopconsult@gmail.com'),
+        'newsletter_endpoint' => env('NEWSLETTER_FORM_ENDPOINT', 'https://formsubmit.co/3741621da38874d6033f5b63302700c1'),
     ],
 
     'slack' => [
