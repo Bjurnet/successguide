@@ -3,18 +3,26 @@
     'description' => 'A practical roadmap for peak performance, leadership excellence, and building a trust-based culture by Edward Bjurstrom.',
     'canonical' => url()->current(),
     'openGraphType' => 'website',
+    'author' => 'Edward Bjurstrom',
+    'socialImage' => null,
+    'socialImageAlt' => null,
     'bookAuthor' => null,
     'profileFirstName' => null,
     'profileLastName' => null,
 ])
 
+@php
+    $image = $socialImage ?? asset('images/the-success-guide-og.png');
+    $imageAlt = $socialImage ? ($socialImageAlt ?: $title) : 'The Success Guide by Edward Bjurstrom — master the human side of success';
+@endphp
+
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" prefix="og: https://ogp.me/ns# book: https://ogp.me/ns/book# profile: https://ogp.me/ns/profile#">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" prefix="og: https://ogp.me/ns# book: https://ogp.me/ns/book# profile: https://ogp.me/ns/profile# article: https://ogp.me/ns/article#">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="{{ $description }}">
-        <meta name="author" content="Edward Bjurstrom">
+        <meta name="author" content="{{ $author }}">
         <meta name="robots" content="index, follow">
         <meta name="theme-color" content="#0e1e2b">
 
@@ -32,11 +40,13 @@
         <meta property="og:title" content="{{ $title }}">
         <meta property="og:description" content="{{ $description }}">
         <meta property="og:url" content="{{ $canonical }}">
-        <meta property="og:image" content="{{ asset('images/the-success-guide-og.png') }}">
-        <meta property="og:image:type" content="image/png">
-        <meta property="og:image:width" content="1200">
-        <meta property="og:image:height" content="630">
-        <meta property="og:image:alt" content="The Success Guide by Edward Bjurstrom — master the human side of success">
+        <meta property="og:image" content="{{ $image }}">
+        @unless ($socialImage)
+            <meta property="og:image:type" content="image/png">
+            <meta property="og:image:width" content="1200">
+            <meta property="og:image:height" content="630">
+        @endunless
+        <meta property="og:image:alt" content="{{ $imageAlt }}">
 
         @if ($bookAuthor)
             <meta property="book:author" content="{{ $bookAuthor }}">
@@ -50,8 +60,10 @@
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="{{ $title }}">
         <meta name="twitter:description" content="{{ $description }}">
-        <meta name="twitter:image" content="{{ asset('images/the-success-guide-og.png') }}">
-        <meta name="twitter:image:alt" content="The Success Guide by Edward Bjurstrom — master the human side of success">
+        <meta name="twitter:image" content="{{ $image }}">
+        <meta name="twitter:image:alt" content="{{ $imageAlt }}">
+
+        {{ $head ?? '' }}
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -1,5 +1,6 @@
 <?php
 
+use App\Actions\LoadBlogPosts;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -9,6 +10,16 @@ Route::get('/', function () {
 Route::view('/about', 'about')->name('about');
 Route::view('/coaching', 'coaching')->name('coaching');
 Route::view('/newsletter', 'newsletter')->name('newsletter');
+
+Route::prefix('blog')->name('blog.')->group(function (): void {
+    $posts = app(LoadBlogPosts::class)->handle(resource_path('blog'));
+
+    Route::view('/', 'blog.index', ['posts' => $posts])->name('index');
+
+    foreach ($posts as $post) {
+        Route::view($post->slug, 'blog.show', ['post' => $post])->name('posts.'.$post->slug);
+    }
+});
 
 Route::view('/og-image', 'og-image')
     ->name('og-image')

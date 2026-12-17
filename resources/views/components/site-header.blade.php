@@ -6,6 +6,7 @@
 
         <nav class="hidden items-center gap-7 text-sm font-semibold text-[#28414f] lg:flex" aria-label="Primary navigation">
             <a href="{{ route('home') }}" @class(['transition-colors hover:text-sky', 'text-sky' => request()->routeIs('home')]) @if (request()->routeIs('home')) aria-current="page" @endif>The Book</a>
+            <a href="{{ route('blog.index') }}" @class(['transition-colors hover:text-sky', 'text-sky' => request()->routeIs('blog.*')]) @if (request()->routeIs('blog.index')) aria-current="page" @endif>Blog</a>
             <a href="{{ route('newsletter') }}" @class(['transition-colors hover:text-sky', 'text-sky' => request()->routeIs('newsletter')]) @if (request()->routeIs('newsletter')) aria-current="page" @endif>Newsletter</a>
             <a href="{{ route('coaching') }}" @class(['transition-colors hover:text-sky', 'text-sky' => request()->routeIs('coaching')]) @if (request()->routeIs('coaching')) aria-current="page" @endif>Coaching</a>
             <a href="{{ route('about') }}" @class(['transition-colors hover:text-sky', 'text-sky' => request()->routeIs('about')]) @if (request()->routeIs('about')) aria-current="page" @endif>About Edward</a>
@@ -21,6 +22,7 @@
             </summary>
             <nav class="absolute inset-x-0 top-full flex w-full flex-col gap-1 border-y border-line bg-white px-5 py-3 text-sm font-semibold text-[#28414f] shadow-xl sm:px-8" aria-label="Mobile navigation">
                 <a href="{{ route('home') }}" @class(['px-3 py-2.5 transition-colors hover:bg-mist', 'bg-mist text-sky' => request()->routeIs('home')]) @if (request()->routeIs('home')) aria-current="page" @endif>The Book</a>
+                <a href="{{ route('blog.index') }}" @class(['px-3 py-2.5 transition-colors hover:bg-mist', 'bg-mist text-sky' => request()->routeIs('blog.*')]) @if (request()->routeIs('blog.index')) aria-current="page" @endif>Blog</a>
                 <a href="{{ route('newsletter') }}" @class(['px-3 py-2.5 transition-colors hover:bg-mist', 'bg-mist text-sky' => request()->routeIs('newsletter')]) @if (request()->routeIs('newsletter')) aria-current="page" @endif>Newsletter</a>
                 <a href="{{ route('coaching') }}" @class(['px-3 py-2.5 transition-colors hover:bg-mist', 'bg-mist text-sky' => request()->routeIs('coaching')]) @if (request()->routeIs('coaching')) aria-current="page" @endif>Coaching</a>
                 <a href="{{ route('about') }}" @class(['px-3 py-2.5 transition-colors hover:bg-mist', 'bg-mist text-sky' => request()->routeIs('about')]) @if (request()->routeIs('about')) aria-current="page" @endif>About Edward</a>

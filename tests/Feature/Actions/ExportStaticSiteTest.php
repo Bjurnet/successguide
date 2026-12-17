@@ -1,6 +1,7 @@
 <?php
 
 use App\Actions\ExportStaticSite;
+use App\Actions\LoadBlogPosts;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Route;
 
@@ -25,12 +26,30 @@ it('exports every public static route and the public assets', function () {
         'https://example.github.io/successguide/',
     );
 
+    $posts = app(LoadBlogPosts::class)->handle(resource_path('blog'));
+
     expect($exportedRoutes)
-        ->toHaveCount(5)
-        ->toContain('/', '/about', '/coaching', '/newsletter', '/export-check');
+        ->toHaveCount(6 + count($posts))
+        ->toContain('/', '/about', '/blog', '/coaching', '/newsletter', '/export-check');
+
+    $blogIndex = File::get($this->exportDirectory.'/blog/index.html');
+
+    foreach ($posts as $post) {
+        $slug = $post->slug;
+        $url = 'https://example.github.io/successguide/blog/'.$slug;
+        $html = File::get($this->exportDirectory.'/blog/'.$slug.'/index.html');
+
+        expect($exportedRoutes)->toContain('/blog/'.$slug)
+            ->and($blogIndex)->toContain('href="'.$url.'"')
+            ->and($html)->toContain('<link rel="canonical" href="'.$url.'">')
+            ->toContain('<meta property="og:type" content="article">')
+            ->toContain('<meta property="og:url" content="'.$url.'">')
+            ->toContain('<script type="application/ld+json">');
+    }
 
     $expectedFiles = [
         'index.html',
+        'blog/index.html',
         'about/index.html',
         'coaching/index.html',
         'newsletter/index.html',

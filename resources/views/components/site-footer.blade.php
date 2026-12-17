@@ -8,6 +8,7 @@
             <h2 class="mb-4 text-xs font-bold tracking-[0.14em] text-muted">EXPLORE</h2>
             <nav class="flex flex-col gap-2.5 text-sm" aria-label="Footer navigation">
                 <a href="{{ route('home') }}" class="transition-colors hover:text-sky-light">The Book</a>
+                <a href="{{ route('blog.index') }}" class="transition-colors hover:text-sky-light">Blog</a>
                 <a href="{{ route('newsletter') }}" class="transition-colors hover:text-sky-light">The Newsletter</a>
                 <a href="{{ route('coaching') }}" class="transition-colors hover:text-sky-light">Coaching &amp; Speaking</a>
                 <a href="{{ route('about') }}" class="transition-colors hover:text-sky-light">About Edward</a>

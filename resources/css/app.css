@@ -44,3 +44,65 @@
         @apply bg-sky text-white;
     }
 }
+
+@layer components {
+    .blog-body {
+        @apply font-serif text-lg leading-[1.7] text-copy-dark sm:text-[19px];
+    }
+
+    .blog-body :where(p, ul, ol, blockquote, pre, table, hr) {
+        @apply my-5;
+    }
+
+    .blog-body :where(h1, h2, h3, h4, h5, h6) {
+        @apply mt-10 mb-4 font-sans text-xl leading-tight font-extrabold text-balance text-navy;
+    }
+
+    .blog-body :where(h1, h2) {
+        @apply text-2xl sm:text-[28px];
+    }
+
+    .blog-body a {
+        @apply text-sky-dark underline decoration-sky/50 underline-offset-4 hover:decoration-sky-dark;
+    }
+
+    .blog-body img {
+        @apply mx-auto my-8 h-auto max-w-full;
+    }
+
+    .blog-body blockquote {
+        @apply my-8 border-l-4 border-sky bg-mist px-6 py-1 text-xl text-navy italic;
+    }
+
+    .blog-body :where(ul, ol) {
+        @apply space-y-2 pl-7 marker:text-sky-dark;
+    }
+
+    .blog-body ul {
+        @apply list-disc;
+    }
+
+    .blog-body ol {
+        @apply list-decimal;
+    }
+
+    .blog-body :where(pre, table) {
+        @apply block overflow-x-auto text-base;
+    }
+
+    .blog-body pre {
+        @apply bg-navy p-5 text-white;
+    }
+
+    .blog-body :not(pre) > code {
+        @apply bg-mist px-1 text-[0.9em];
+    }
+
+    .blog-body :where(th, td) {
+        @apply border border-line px-4 py-2;
+    }
+
+    .blog-body hr {
+        @apply my-10 border-line;
+    }
+}
