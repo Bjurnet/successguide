@@ -17,7 +17,7 @@
         <div>
             <h2 class="mb-4 text-xs font-bold tracking-[0.14em] text-muted">GET IN TOUCH</h2>
             <div class="flex flex-col gap-2.5 text-sm">
-                <a href="mailto:ed@mountaintopconsult.com" class="transition-colors hover:text-sky-light">ed@mountaintopconsult.com</a>
+                <a href="mailto:Ed.mountaintopconsult@gmail.com" class="transition-colors hover:text-sky-light">Ed.mountaintopconsult@gmail.com</a>
                 <a href="https://www.amazon.com/dp/B0G4RBL543" target="_blank" rel="noopener" class="transition-colors hover:text-sky-light">Buy on Amazon ↗</a>
                 <a href="https://mountaintopconsult.com" target="_blank" rel="noopener" class="transition-colors hover:text-sky-light">Mountain Top Consulting ↗</a>
             </div>
@@ -26,7 +26,7 @@
     <div class="border-t border-white/10">
         <div class="mx-auto flex max-w-[1180px] flex-col gap-2 px-5 py-5 text-xs text-muted sm:px-8 md:flex-row md:justify-between md:text-[13px]">
             <span>© {{ now()->year }} Edward Bjurstrom. All rights reserved.</span>
-            <span>For speaking, media, or consulting inquiries: ed@mountaintopconsult.com</span>
+            <span>For speaking, media, or consulting inquiries: Ed.mountaintopconsult@gmail.com</span>
         </div>
     </div>
 </footer>

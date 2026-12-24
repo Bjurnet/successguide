@@ -87,7 +87,7 @@
             <p class="mt-3 text-base leading-relaxed text-copy">Start with the book. Stay for the newsletter. And if your team needs more, I'm one email away.</p>
             <div class="mt-7 flex flex-col justify-center gap-3.5 sm:flex-row">
                 <a href="https://www.amazon.com/dp/B0G4RBL543" target="_blank" rel="noopener" class="bg-sky px-[30px] py-[15px] text-[15.5px] font-bold text-white transition-colors hover:bg-sky-dark">Get the Book on Amazon →</a>
-                <a href="mailto:ed@mountaintopconsult.com" class="border-[1.5px] border-[#9cc6de] px-6 py-[14px] text-[15px] font-semibold text-sky-dark transition-colors hover:bg-mist-light">Email me</a>
+                <a href="mailto:Ed.mountaintopconsult@gmail.com" class="border-[1.5px] border-[#9cc6de] px-6 py-[14px] text-[15px] font-semibold text-sky-dark transition-colors hover:bg-mist-light">Email me</a>
             </div>
         </div>
     </section>

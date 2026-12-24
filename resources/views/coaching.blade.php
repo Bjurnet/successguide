@@ -9,7 +9,7 @@
             <h1 class="text-[36px] leading-[1.12] font-extrabold tracking-[-0.015em] text-balance sm:text-[44px]">The book gives you the map. Sometimes you want a guide on the climb.</h1>
             <p class="mt-5 font-serif text-[18px] leading-[1.6] text-copy-dark sm:text-[19px]">Through Mountain Top Consulting, I work directly with leaders, teams, and organizations — especially in regulated industries where the pressure is real and the stakes are high.</p>
             <div class="mt-8 flex flex-col justify-center gap-3.5 sm:flex-row">
-                <a href="mailto:ed@mountaintopconsult.com" class="bg-sky px-[30px] py-[15px] text-[15.5px] font-bold text-white shadow-[0_4px_14px_rgba(31,143,208,.35)] transition-colors hover:bg-sky-dark">Start a conversation →</a>
+                <a href="mailto:Ed.mountaintopconsult@gmail.com" class="bg-sky px-[30px] py-[15px] text-[15.5px] font-bold text-white shadow-[0_4px_14px_rgba(31,143,208,.35)] transition-colors hover:bg-sky-dark">Start a conversation →</a>
                 <a href="https://mountaintopconsult.com/service/" target="_blank" rel="noopener" class="border-[1.5px] border-[#9cc6de] px-6 py-[14px] text-[15px] font-semibold text-sky-dark transition-colors hover:bg-mist-light">Full services at mountaintopconsult.com ↗</a>
             </div>
         </div>
@@ -75,7 +75,7 @@
             <h2 class="text-[28px] font-extrabold">Tell me about your team.</h2>
             <p class="mt-3 text-base leading-[1.6] text-copy-light">Email me directly — I read every message. We'll figure out together whether coaching, consulting, or a workshop is the right fit.</p>
             <div class="mt-7 flex flex-col justify-center gap-3.5 sm:flex-row">
-                <a href="mailto:ed@mountaintopconsult.com" class="bg-sky px-[30px] py-[15px] text-[15.5px] font-bold text-white transition-colors hover:bg-sky-dark">ed@mountaintopconsult.com</a>
+                <a href="mailto:Ed.mountaintopconsult@gmail.com" class="bg-sky px-[30px] py-[15px] text-[15.5px] font-bold text-white transition-colors hover:bg-sky-dark">Ed.mountaintopconsult@gmail.com</a>
                 <a href="https://mountaintopconsult.com/service/" target="_blank" rel="noopener" class="border-[1.5px] border-[#8ed0f0]/40 px-6 py-[14px] text-[15px] font-semibold text-[#8ed0f0] transition-colors hover:bg-[#8ed0f0]/10">Mountain Top Consulting ↗</a>
             </div>
         </div>
