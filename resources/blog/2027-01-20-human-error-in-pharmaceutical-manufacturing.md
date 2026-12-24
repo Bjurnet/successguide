@@ -29,7 +29,7 @@ A deviation closed as human error answers nothing. The document is complete, the
 
 ## Five things that make a job easy to get wrong
 
-![A simple radial diagram: a navy centre box reading "the mistake", connected to five pale boxes labelled documentation, equipment design, process design, staffing levels and leadership decisions](/images/blog/human-error-contributing-factors.webp)
+![A simple radial diagram: a navy center box reading "the mistake", connected to five pale boxes labeled documentation, equipment design, process design, staffing levels and leadership decisions](/images/blog/human-error-contributing-factors.webp)
 
 **Documentation that is unclear.** If the procedure can be read two ways, someone will read it the other way. Two shifts follow the same step and do different things, each believing they got it right.
 
@@ -39,17 +39,17 @@ A deviation closed as human error answers nothing. The document is complete, the
 
 **Staffing levels.** When the shift is thin, the work still has to happen in the same hours. People stop pausing, because there’s nobody to take over while they pause.
 
-**Leadership decisions.** What gets prioritised, how many things run at once, how a mistake is received when it’s reported. All of it shapes behaviour long before anyone touches a batch record.
+**Leadership decisions.** What gets prioritized, how many things run at once, how a mistake is received when it’s reported. All of it shapes behavior long before anyone touches a batch record.
 
 Here’s the part that matters most. The operators and technicians are the true experts on what makes their job harder. They know which step is clumsy, which screen confuses people, which shift has nobody spare. They will only tell you where trust exists. Where a mistake gets written up, nobody volunteers.
 
 ## The requalification I stopped so people could rest
 
-We were renovating and modernising an existing aseptic filling facility, adding a second filling line while the existing one kept running. The last piece was requalifying the adjoining spaces and hallways, which needed three consecutive days where environmental monitoring met the acceptance criteria.
+We were renovating and modernizing an existing aseptic filling facility, adding a second filling line while the existing one kept running. The last piece was requalifying the adjoining spaces and hallways, which needed three consecutive days where environmental monitoring met the acceptance criteria.
 
 For a number of weeks, one of those three days failed. The other two were fine. There was no pattern and no obvious root cause, and each failure meant a double cleaning that took about a day. Everyone was behind schedule and the year-end was close.
 
-I realised we could not keep documenting failure after failure, and that the people working so hard on this were tired and frustrated. So I halted the requalification and said we would pick it up after the year-end break.
+I realized we could not keep documenting failure after failure, and that the people working so hard on this were tired and frustrated. So I halted the requalification and said we would pick it up after the year-end break.
 
 In January we restarted, and we were immediately successful.
 
